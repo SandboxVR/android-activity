@@ -24,8 +24,8 @@ native-activity = []
 [dependencies]
 log = "0.4"
 jni-sys = "0.3"
-ndk = { git = "https://github.com/zarik5/android-ndk-rs", rev = "dea742a" }
-ndk-sys = { git = "https://github.com/zarik5/android-ndk-rs", rev = "dea742a" }
+ndk = { git = "https://github.com/SandboxVR/ndk.git", rev = "c3872c2f4b74de83add461f3b8a5bb313d0123b9" }
+ndk-sys = { git = "https://github.com/SandboxVR/ndk.git", rev = "c3872c2f4b74de83add461f3b8a5bb313d0123b9" }
 ndk-context = "0.1"
 android-properties = "0.2"
 num_enum = "0.5"
